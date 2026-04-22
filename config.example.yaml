@@ -1,0 +1,73 @@
+server:
+  host: 127.0.0.1
+  port: 8765
+models:
+  - name: codebuddy-glm-4.7
+    description: CodeBuddy CLI - GLM 4.7 (free)
+    cli:
+      command: codebuddy
+      args_template: --print --model glm-4.7
+      prompt_position: tail
+      timeout: 300
+    stream:
+      supported: true
+      format: plain
+    token_estimate:
+      method: char_ratio
+      ratio: 2.5
+  - name: codebuddy-glm-4.6
+    description: CodeBuddy CLI - GLM 4.6 (free)
+    cli:
+      command: codebuddy
+      args_template: --print --model glm-4.6
+      prompt_position: tail
+      timeout: 300
+    stream:
+      supported: true
+      format: plain
+    token_estimate:
+      method: char_ratio
+      ratio: 2.5
+  - name: codebuddy-glm-4.6v
+    description: CodeBuddy CLI - GLM 4.6V (free)
+    cli:
+      command: codebuddy
+      args_template: --print --model glm-4.6v
+      prompt_position: tail
+      timeout: 300
+    stream:
+      supported: true
+      format: plain
+    token_estimate:
+      method: char_ratio
+      ratio: 2.5
+  - name: codebuddy-deepseek-v3
+    description: CodeBuddy CLI - DeepSeek V3.2 (free)
+    cli:
+      command: codebuddy
+      args_template: --print --model deepseek-v3-2-volc
+      prompt_position: tail
+      timeout: 300
+    stream:
+      supported: true
+      format: plain
+    token_estimate:
+      method: char_ratio
+      ratio: 2.5
+  - name: codebuddy-minimax-m2.5
+    description: CodeBuddy CLI - MiniMax M2.5 (x0.17 credits)
+    cli:
+      command: codebuddy
+      args_template: --print --model minimax-m2.5
+      prompt_position: tail
+      timeout: 300
+    stream:
+      supported: true
+      format: plain
+    token_estimate:
+      method: char_ratio
+      ratio: 2.5
+defaults:
+  model: codebuddy-glm-4.7
+  api_key: ""
+  max_concurrency: 5
